@@ -1,1 +1,54 @@
 @import "tailwindcss";
+@plugin "daisyui";
+
+.fex-aabhas::-webkit-scrollbar{
+    display: none;
+}
+
+/* custom scrollbar used on users list */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(200,200,200,0.12);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(200,200,200,0.18);
+}
+
+/* firefox */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(200,200,200,0.12) transparent;
+}
+
+/* ensure text truncation works inside flex containers */
+.min-w-0 {
+  min-width: 0;
+}
+
+
+/* custom scrollbar for messages and user lists */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(200,200,200,0.12);
+  border-radius: 999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(200,200,200,0.18);
+}
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(200,200,200,0.12) transparent;
+}
